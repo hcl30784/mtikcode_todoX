@@ -1,0 +1,3 @@
+rFX4Lw83EX7bsZb8
+
+mongodb+srv://hhung_db_user:rFX4Lw83EX7bsZb8@cluster0.hoyzunc.mongodb.net/?appName=Cluster0
